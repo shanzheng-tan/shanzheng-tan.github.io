@@ -18,17 +18,17 @@
   links:
     model: https://huggingface.co/microsoft/wham
 
-- title: Inside Line Sim
+- title: FM-1 FMB Vocal Synth
   summary: >-
-    Browser simulator for marathon canoe and kayak racing. Reshape the river,
-    model current and boat wash, and race K1/K2/C1/C2 formations to find the
-    faster line before race day.
-  image: /assets/img/projects/inside-line-sim.png
+    Firmware for the M-VAVE FM-1 synth that simulates a singing voice from lungs
+    to lips, based on CHIMERA. It sings words and melodies, beatboxes, and plays
+    creatures from a dubstep robot to a babbling squid.
+  image: /assets/img/projects/fmb-vocal.gif
   year: 2026
-  tags: [JavaScript, Simulation, Paddling]
+  tags: [Firmware, C, Synthesizer, MIDI]
   featured: true
   links:
-    live: https://shan-sherif.github.io/inside-line-sim/
+    live: https://shan-sherif.github.io/fm-1-fmb-vocal/
 
 - title: FM-1 Midi-Mania
   summary: >-
@@ -41,6 +41,17 @@
   featured: true
   links:
     live: https://shan-sherif.github.io/fm-1-midi-mania/
+
+- title: Inside Line Sim
+  summary: >-
+    Browser simulator for marathon canoe and kayak racing. Reshape the river,
+    model current and boat wash, and race K1/K2/C1/C2 formations to find the
+    faster line before race day.
+  image: /assets/img/projects/inside-line-sim.png
+  year: 2026
+  tags: [JavaScript, Simulation, Paddling]
+  links:
+    live: https://shan-sherif.github.io/inside-line-sim/
 
 - title: Cobot Sandbox
   summary: >-
