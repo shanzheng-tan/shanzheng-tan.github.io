@@ -5,12 +5,21 @@
 #   image_link:     optional, makes the image clickable (e.g. the original post)
 #   subtitle:       optional grey line under the name
 
+- name: Oceania Sprint Medals
+  subtitle: 2026 Oceania Canoe Sprint Championships, Adelaide
+  summary: >-
+    Four medals at West Lakes in December 2026: gold in the Senior Men C2
+    500m with Ryan Ness, silver in the C1 5000m and bronze in both the
+    C1 500m and C1 1000m.
+  image: /assets/img/beyond-work/oceania-2026.jpg # colour-corrected: contrast and saturation lifted
+
 - name: Canoe Racing
   subtitle: Paddle Australia Masters C1 marathon champion, long & short course, 2026
   summary: >-
-    Marathon racing. Started on the UK Hasler circuit around Cambridge,
-    moving up from Division 9 to 6, and now racing in Victoria,
-    Australia. Results are listed further down this page.
+    Marathon and sprint racing. Started on the UK Hasler circuit around
+    Cambridge, moving up from Division 9 to 6, and now racing in Australia,
+    from Victorian marathons to national and Oceania sprint championships.
+    Results are listed further down this page.
   image: /assets/img/beyond-work/canoe-racing.jpg
   image_link: https://www.facebook.com/groups/AustrlianCanoeRacing/permalink/2935556803304340/
 

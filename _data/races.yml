@@ -5,7 +5,7 @@
 #   status:   optional text such as DNF, DNS, DSQ
 #   field:    optional number of starters, shown as "2 / 18"
 #   link:     optional link to official results
-#   level:    optional badge: national | state
+#   level:    optional badge: international | national | state
 #   note:     optional short line shown under the event
 #
 # Sources:
@@ -14,6 +14,47 @@
 #   Singapore: https://scf.org.sg/event/2025-itcc/
 
 # ---------- Australia (Webscorer / Paddle Australia regattas) ----------
+
+# 2026 Oceania Canoe Sprint Championships, West Lakes, Adelaide, 3-6 Dec 2026
+# (run alongside Paddle Australia Canoe Sprint Grand Prix 1).
+# Source: https://paddlestats.eu/results/379. Per-race days aren't confirmed;
+# the 1000m finals were on the final day (6 Dec), the rest are set to 3 Dec.
+
+- date: 2026-12-06
+  event: Oceania Canoe Sprint Championships
+  level: international
+  location: West Lakes, Adelaide, SA, Australia
+  class: Senior Men C1 1000m
+  position: 3
+  time: "5:49.97"
+  link: https://paddlestats.eu/results/379
+
+- date: 2026-12-03
+  event: Oceania Canoe Sprint Championships
+  level: international
+  location: West Lakes, Adelaide, SA, Australia
+  class: Senior Men C2 500m (with Ryan Ness)
+  position: 1
+  time: "2:14.77"
+  link: https://paddlestats.eu/results/379
+
+- date: 2026-12-03
+  event: Oceania Canoe Sprint Championships
+  level: international
+  location: West Lakes, Adelaide, SA, Australia
+  class: Senior Men C1 500m
+  position: 3
+  time: "2:32.91"
+  link: https://paddlestats.eu/results/379
+
+- date: 2026-12-03
+  event: Oceania Canoe Sprint Championships
+  level: international
+  location: West Lakes, Adelaide, SA, Australia
+  class: Senior Men C1 5000m
+  position: 2
+  time: "32:23.00"
+  link: https://paddlestats.eu/results/379
 
 - date: 2026-08-02
   event: Salty Single Blader, Race 3
@@ -34,7 +75,7 @@
 - date: 2026-05-17
   event: PV Marathon Yarra Bender
   location: Fairfield, VIC, Australia
-  class: C2 Doubles 9km
+  class: C2 Doubles 9km (with Paul Harrington)
   position: 1
   time: "51:34.9"
   link: https://www.webscorer.com/racedetails?raceid=432394&did=590872&cid=3358214
@@ -254,6 +295,19 @@
   position: 4
   time: "0:34:33"
   link: https://flatwaterracing.weebly.com/uploads/2/8/9/2/28922255/bsfws22e.pdf
+
+# Wildwater racing. Source: https://wildwaterresults.paddleuk.org.uk
+# Course: Elford (nr Tamworth) to Burton upon Trent, 14 miles, grade 1-2.
+
+- date: 2025-02-15
+  event: Tame the Trent Descent (wildwater, mass start)
+  location: River Trent, Elford to Burton upon Trent, UK
+  class: MC1 Senior
+  position: 3
+  field: 3
+  time: "2:03:33"
+  note: 14-mile wildwater descent
+  link: https://wildwaterresults.paddleuk.org.uk/wp-content/uploads/racecontrol/results/2025/2025-02-15-Non_Ranking-Mass-Start-Tame-the-Trent-Descent.pdf
 
 # Marathon results. Source: https://entries.canoemarathon.org.uk
 
